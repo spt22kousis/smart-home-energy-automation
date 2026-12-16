@@ -1,0 +1,7 @@
+# Normalize line endings so Windows and other machines produce the same diffs
+* text=auto eol=lf
+
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ico binary

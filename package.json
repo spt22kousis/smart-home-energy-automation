@@ -1,0 +1,23 @@
+{
+  "name": "smart-home-energy-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Home Energy & Comfort Automation System (Group 15)",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm test -w server",
+    "db:reset": "npm run db:reset -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

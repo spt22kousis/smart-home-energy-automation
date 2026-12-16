@@ -7,7 +7,7 @@
 ## 文件
 
 - [系統規格文件](docs/specification.md)（正式繳交規格：問題與範圍、架構與領域模型、行為規格、測試指南、執行方式）
-- [課程專題說明](docs/course-requirements.pdf)
+- 課程專題說明：由授課教師提供，未收錄於本 repo
 - [專題提案](docs/proposal-group15.pdf)
 
 ## 技術棧

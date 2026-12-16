@@ -18,6 +18,9 @@ build/
 .env.*
 !.env.example
 
+# Course material from the instructor (kept locally, not redistributed)
+docs/course-requirements.pdf
+
 # Logs
 logs/
 *.log
